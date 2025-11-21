@@ -2,13 +2,13 @@
 
 Repositori ini berisi proyek *machine learning* untuk memprediksi properti petrofisika (seperti VSH, PHIF, dan SW) menggunakan data log sumur (*well log*). Proyek ini dikembangkan oleh "Tim Kuning".
 
-## 📂 Dataset
+## Dataset
 File data utama yang digunakan dalam proyek ini:
 * **`train.csv`**: Data pelatihan yang berisi pengukuran log sumur dan target petrofisika.
 * **`test.csv`**: Data uji untuk melakukan prediksi.
 * **`real_test_result.csv`**: Hasil aktual atau *ground truth* untuk validasi.
 
-## 🛠️ Metodologi & Workflow
+##  Metodologi & Workflow
 Proses pemodelan dilakukan dalam notebook `model/Tim Kuning.ipynb` dengan tahapan berikut:
 
 ### 1. Preprocessing Data
@@ -30,7 +30,7 @@ Kinerja model dievaluasi menggunakan metrik:
 * **$R^2$ Score** (Koefisien Determinasi)
 * Visualisasi plot log sumur (*depth plot*) untuk membandingkan nilai prediksi vs aktual.
 
-## 🚀 Cara Penggunaan
+##  Cara Penggunaan
 1.  Pastikan semua *dependencies* terinstal (pandas, numpy, scikit-learn, xgboost, lightgbm, pyod, mlens, dll).
 2.  Jalankan notebook `model/Tim Kuning.ipynb`.
 3.  Notebook akan memuat data, melatih model *ensemble*, dan menghasilkan prediksi properti sumur.
